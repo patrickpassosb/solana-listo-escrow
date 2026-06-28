@@ -1,0 +1,22 @@
+[toolchain]
+package_manager = "npm"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+solana_listo_escrow = "4fDJEKebxR87iBWnFsQD4KT6fNNbqyUsZKB4bqR8hT3q"
+
+[programs.devnet]
+solana_listo_escrow = "4fDJEKebxR87iBWnFsQD4KT6fNNbqyUsZKB4bqR8hT3q"
+
+[provider]
+cluster = "Devnet"
+wallet = "../solana-zero-to-hero-1/challenge-wallet.json"
+
+[scripts]
+test = "cargo test"
+interact = "node scripts/interact.js"
+
+[hooks]
